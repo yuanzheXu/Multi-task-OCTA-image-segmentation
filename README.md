@@ -2,7 +2,7 @@
 
 **Multi-task segmentation of retinal OCT/OCTA images on OCTA-500**
 
-Yuanzhe Xu (<yuanzhexu42@163.com>), Yanlin He (<ylhe@tjutcm.edu.cn>)  
+Yuanzhe Xu (<yuanzhexu42@163.com>), Yimin Zhang (<yiminzhang42@163.com>), Yanlin He (<ylhe@tjutcm.edu.cn>)  
 Public Health Science and Engineering College, Tianjin University of Traditional Chinese Medicine, Tianjin 301617, China  
 Corresponding author: Yanlin He
 
@@ -76,6 +76,7 @@ The citation of our paper will be added here upon publication.
 ## Contact
 
 - Yuanzhe Xu: <yuanzhexu42@163.com>
+- Yimin Zhang: <yiminzhang42@163.com>
 - Yanlin He (corresponding author): <ylhe@tjutcm.edu.cn>
 
 For questions about the project or the code release, please contact the corresponding author.
